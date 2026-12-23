@@ -199,32 +199,7 @@ The real power is live visibility. Using WebSockets, Sentinel updates in real ti
     ],
     note: 'Actively improving — next up: AI-based burnout prediction, Slack notifications, and sprint analytics.',
   },
-  {
-    name: 'MoviesAI',
-    type: 'web',
-    tagline: 'Tell it your mood, get a watchlist. AI movie discovery.',
-    description:
-      'AI-powered movie discovery site that recommends films based on your mood and genre preferences.',
-    longDescription: `Qulinejb is an AI-powered movie discovery platform for people who want smarter recommendations. Instead of endless browsing, users describe their current mood and the AI engine — powered by OpenRouter — curates a personalized watchlist on the spot.
-
-The platform pulls live movie data from TMDB, giving users rich metadata, posters, trailers, and ratings. Users can filter by genre, save films to a Watch Later list, and revisit their Recently Viewed history.`,
-    stack: ['Next.js', 'TMDB API', 'OpenRouter API'],
-    livePreview: 'https://musical-mermaid-3190fe.netlify.app/',
-    cover: '/images/opt/m1.jpg',
-    images: [
-      '/images/opt/m1.jpg',
-      '/images/opt/m2.jpg',
-      '/images/opt/m3.jpg',
-      '/images/opt/m4.jpg',
-    ],
-    features: [
-      'AI mood-based movie recommendations',
-      'Browse by genre',
-      'Watch Later list',
-      'Recently Viewed history',
-      'Live movie data from TMDB',
-    ],
-  },
+  
   {
     name: 'MoviesAI',
     type: 'web',
@@ -361,17 +336,39 @@ const skills = [
   {
     area: 'Mobile',
     description: 'Cross-platform apps, shipped to the stores',
-    skills: ['React Native', 'iOS & Android', 'App Store & Play Store deployment', 'RevenueCat', 'Firebase'],
+    skills: [
+      'React Native',
+      'iOS & Android',
+      'App Store & Play Store deployment',
+      'RevenueCat',
+      'Firebase',
+    ],
   },
   {
     area: 'Frontend',
     description: 'Interfaces that feel fast and considered',
-    skills: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'SASS', 'Material UI', 'HTML & CSS'],
+    skills: [
+      'React',
+      'Next.js',
+      'TypeScript',
+      'JavaScript',
+      'Tailwind CSS',
+      'SASS',
+      'Material UI',
+      'HTML & CSS',
+    ],
   },
   {
     area: 'Backend',
     description: 'APIs, data, and real-time systems',
-    skills: ['Node.js', 'Express.js', 'MySQL', 'REST APIs', 'WebSockets', 'Stripe'],
+    skills: [
+      'Node.js',
+      'Express.js',
+      'MySQL',
+      'REST APIs',
+      'WebSockets',
+      'Stripe',
+    ],
   },
   {
     area: 'AI',
@@ -381,7 +378,13 @@ const skills = [
   {
     area: 'Architecture',
     description: 'Keeping complexity in check',
-    skills: ['Redux', 'Component architecture', 'SOLID', 'System design', 'DSA'],
+    skills: [
+      'Redux',
+      'Component architecture',
+      'SOLID',
+      'System design',
+      'DSA',
+    ],
   },
   {
     area: 'Quality & Tooling',
