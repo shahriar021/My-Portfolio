@@ -10,7 +10,8 @@ const about = {
   focus: 'Mobile & Full-Stack',
   location: 'Bangladesh',
   currently: { role: 'Software Engineer', company: 'Sparktech Software' },
-  picture: 'https://avatars.githubusercontent.com/u/95222498?v=4',
+  picture: '/images/shahriar_new.jpg',
+
   description:
     'I’m a software engineer with a B.Sc. in Computer Science and Engineering and experience spanning freelance work, software quality assurance, and product teams. I build mobile and web applications with React Native, React, TypeScript, and Node.js — taking features from a clear requirement through implementation, testing, and release.',
   resume: '/Shahriar_Chowdhury_Resume.pdf',
@@ -32,7 +33,8 @@ const projects = [
   {
     name: 'Arkive',
     type: 'app',
-    tagline: 'Multivendor fashion marketplace with a social feed and AI search.',
+    tagline:
+      'Multivendor fashion marketplace with a social feed and AI search.',
     description:
       'A multivendor e-commerce app with social and AI-powered features — live on the App Store and Google Play.',
     longDescription: `Arkive is a dynamic multivendor e-commerce platform that connects sellers and buyers in one place. Beyond traditional shopping, Arkive integrates a social news feed where users and sellers can post updates, share product highlights, and engage with the community.
@@ -58,7 +60,8 @@ With advanced analytics, buyers and sellers can view dynamic stats to track perf
     ],
     sourceCode: 'https://github.com/shahriar021/e-commerce-app.git',
     apk: 'https://drive.google.com/file/d/1pCs77bdwwPOm6VhO_6a_rdXoidDYNDqb/view?usp=drive_link',
-    playStore: 'https://play.google.com/store/apps/details?id=com.sparktech.sas',
+    playStore:
+      'https://play.google.com/store/apps/details?id=com.sparktech.sas',
     appStore: 'https://apps.apple.com/us/app/arkive-ecom/id6761667415',
   },
   {
@@ -94,7 +97,14 @@ The app is published on the Apple App Store.`,
 Powered by LangChain and Groq's LLaMA 3.3 70B model, the app instantly analyzes the document and returns a clear summary, the user's legal rights, dangerous clauses to watch out for, and step-by-step advice — all explained in simple Bangla.
 
 No signup needed. Completely free. Built to make legal help accessible to everyone.`,
-    stack: ['Next.js', 'LangChain', 'Groq', 'LLaMA 3.3 70B', 'TypeScript', 'Tailwind CSS'],
+    stack: [
+      'Next.js',
+      'LangChain',
+      'Groq',
+      'LLaMA 3.3 70B',
+      'TypeScript',
+      'Tailwind CSS',
+    ],
     livePreview: 'https://ailawyerapp.netlify.app/',
     cover: '/images/opt/aiLawyer.jpg',
     images: ['/images/opt/aiLawyer.jpg'],
@@ -190,7 +200,7 @@ The real power is live visibility. Using WebSockets, Sentinel updates in real ti
     note: 'Actively improving — next up: AI-based burnout prediction, Slack notifications, and sprint analytics.',
   },
   {
-    name: 'Qulinejb',
+    name: 'MoviesAI',
     type: 'web',
     tagline: 'Tell it your mood, get a watchlist. AI movie discovery.',
     description:
@@ -199,7 +209,7 @@ The real power is live visibility. Using WebSockets, Sentinel updates in real ti
 
 The platform pulls live movie data from TMDB, giving users rich metadata, posters, trailers, and ratings. Users can filter by genre, save films to a Watch Later list, and revisit their Recently Viewed history.`,
     stack: ['Next.js', 'TMDB API', 'OpenRouter API'],
-    livePreview: 'https://qulinejb.netlify.app/',
+    livePreview: 'https://musical-mermaid-3190fe.netlify.app/',
     cover: '/images/opt/m1.jpg',
     images: [
       '/images/opt/m1.jpg',
@@ -213,6 +223,89 @@ The platform pulls live movie data from TMDB, giving users rich metadata, poster
       'Watch Later list',
       'Recently Viewed history',
       'Live movie data from TMDB',
+    ],
+  },
+  {
+    name: 'MoviesAI',
+    type: 'web',
+    tagline: 'Tell it your mood, get a watchlist. AI movie discovery.',
+    description:
+      'AI-powered movie discovery site that recommends films based on your mood and genre preferences.',
+    longDescription: `Qulinejb is an AI-powered movie discovery platform for people who want smarter recommendations. Instead of endless browsing, users describe their current mood and the AI engine — powered by OpenRouter — curates a personalized watchlist on the spot.
+
+The platform pulls live movie data from TMDB, giving users rich metadata, posters, trailers, and ratings. Users can filter by genre, save films to a Watch Later list, and revisit their Recently Viewed history.`,
+    stack: ['Next.js', 'TMDB API', 'OpenRouter API'],
+    livePreview: 'https://musical-mermaid-3190fe.netlify.app/',
+    cover: '/images/opt/m1.jpg',
+    images: [
+      '/images/opt/m1.jpg',
+      '/images/opt/m2.jpg',
+      '/images/opt/m3.jpg',
+      '/images/opt/m4.jpg',
+    ],
+    features: [
+      'AI mood-based movie recommendations',
+      'Browse by genre',
+      'Watch Later list',
+      'Recently Viewed history',
+      'Live movie data from TMDB',
+    ],
+  },
+  {
+    name: 'CarePoint Clinic',
+    type: 'web',
+    tagline:
+      'Find the right doctor, book appointments, and get care without the wait.',
+    description:
+      'A modern healthcare appointment booking platform that helps patients discover doctors, explore specialties, check availability, and book appointments online.',
+    longDescription: `CarePoint Clinic is a modern healthcare appointment booking platform designed to make finding and booking medical consultations easier. Patients can search for doctors by name or specialty, explore healthcare professionals, compare their experience and consultation fees, and find available appointment slots.
+
+The platform provides a streamlined booking experience with real-time appointment availability, instant booking confirmation, and automated reminders through SMS and email. Its clean, intuitive interface helps patients manage their healthcare appointments without unnecessary waiting or phone calls.
+
+The platform also features specialist discovery, doctor profiles, appointment scheduling, and a user-friendly booking workflow designed to improve accessibility and the overall patient experience.`,
+    stack: [
+      // Add your actual technologies here
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+    ],
+    livePreview: '', // Add your deployed URL
+    cover: '/images/opt/ncv.png',
+    images: [
+      '/images/opt/ncv.png',
+      // Add additional project screenshots
+    ],
+    features: [
+      'Search doctors by name or medical specialty',
+      'Browse medical specialties and consultants',
+      'Doctor profiles with experience and consultation fees',
+      'Real-time appointment availability',
+      'Interactive appointment slot selection',
+      'Instant appointment booking and confirmation',
+      'Automated SMS and email reminders',
+      'Modern, responsive healthcare interface',
+    ],
+  },
+  {
+    name: 'Dhaka Drive',
+    type: 'web',
+    tagline: 'An open-world 3D driving game on the streets of Dhaka.',
+    description:
+      'A browser-based 3D driving game with realistic car handling, busy Dhaka traffic and street life. Free to play on itch.io.',
+    longDescription: `Dhaka Drive is a 3D driving game I built that runs directly in the browser. You drive a 2005 Corolla through Dhaka streets filled with traffic, rickshaws, buses, CNGs, fuchka carts and a kacha bazar. You can step out and walk around, open each door, the bonnet and the boot, and get chased by the police. The focus was on making the car feel good to drive, with custom physics, an automatic gearbox, damage effects and a cockpit view.`,
+    stack: ['JavaScript', 'Three.js', 'WebGL', 'HTML5', 'CSS', 'glTF/GLB'],
+    livePreview: 'https://shahriar001.itch.io/dhaka-drive',
+    cover: '/images/opt/dhaka1.jpg',
+    images: ['/images/opt/dhaka1.jpg'],
+    features: [
+      'Custom car physics with automatic gearbox',
+      'Chase and cockpit camera views',
+      'Openable doors, bonnet and boot',
+      'Walk around on foot and get in or out of the car',
+      'Dhaka traffic, crowds, street food carts and bazar',
+      'Police chases',
+      'Crash damage with dents and cracked glass',
+      'Runs in the browser, no install needed (keyboard required)',
     ],
   },
 ]
@@ -322,6 +415,11 @@ const education = {
       title: 'SQL',
       issuer: 'HackerRank',
       link: 'https://www.hackerrank.com/certificates/iframe/53f3cc9da2b7',
+    },
+    {
+      title: 'DevOps',
+      issuer: 'Simplilearn',
+      link: 'https://drive.google.com/file/d/1hgTh78SboHvP3JjiaRTwhFpVohkpbmxC/view?usp=sharing',
     },
   ],
 }
